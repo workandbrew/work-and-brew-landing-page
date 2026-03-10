@@ -90,7 +90,7 @@ I started building Work & Brew after being inspired by a local cafe owner right 
 
 *Like most early stage projects, Work & Brew is still an experiment. The goal right now is to learn quickly, build thoughtfully, and hopefully create something genuinely useful for people who work remotely.*
 
-Denisse Medina Flores
+Denisse Medina Flores<br>
 **Founder, Work & Brew**
 
 Contributing
