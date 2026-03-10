@@ -15,7 +15,7 @@ server/.env
 .env.*
 .env.local
 !.env.example
-server/*.json
+server/package-log.json
 server/.env
 
 # Logs

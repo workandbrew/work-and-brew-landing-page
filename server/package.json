@@ -1,0 +1,16 @@
+{
+  "name": "work-and-brew-server",
+  "private": true,
+  "type": "module",
+  "main": "subscribe.js",
+  "scripts": {
+    "start": "node subscribe.js",
+    "dev": "node subscribe.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^17.2.4",
+    "express": "^5.2.1",
+    "express-rate-limit": "^8.2.1"
+  }
+}
