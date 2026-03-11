@@ -112,6 +112,7 @@ app.post("/subscribe", async (req, res) => {
       if (data.code === "duplicate_parameter") {
         return res.status(409).json({
           error: "Already on the list! ☕️",
+          event: "waitlist_signup_duplicate_email",
         });
       }
 
