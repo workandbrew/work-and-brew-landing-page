@@ -1,5 +1,5 @@
-# Work & Brew ☕️
-Work & Brew is a discovery platform designed to help New Yorkers find cafés that are actually good for getting work done.
+# Work & Brew ☕️ - Landing Page
+Work & Brew is a discovery platform designed to help New Yorkers find cafés that are actually verified by real trusted natives for getting work done.
 
 #### This repository contains the landing page and signup infrastructure for the Work & Brew waitlist — the first step toward building a curated workspace café platform starting in New York City.
 
